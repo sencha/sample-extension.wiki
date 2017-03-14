@@ -28,4 +28,4 @@ sencha generate app -ext -classic EB examples/easy-button-classic
 
 6. Add some nice `README.md` instruction. Refer to this example [README.md](https://github.com/sencha/sample-extension/blob/master/README.md)
 
-7. Commit the workspace folder into GitHub public repo. **Your repo is ready to be shared on Sencha Market.**
+7. Commit the workspace folder into GitHub public repo. **Your repo is ready to be shared on SenchaDevs.**
