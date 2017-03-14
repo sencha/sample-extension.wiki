@@ -1,5 +1,3 @@
-# How To Create and Distribute Your Sencha Ext JS Extension
-
 1. Create a Sencha workspace by running the following command:
 ```
 sencha -sdk /path/to/extjs/sdk/folder generate workspace /path/to/workspace/folder
